@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Lock, Mail, Sprout, User, AlertCircle } from "lucide-react";
+import { apiUrl } from "../config";
 
 export default function LoginPage({ onAuthenticated }) {
   const [mode, setMode] = useState("login"); // "login" | "register"
@@ -21,7 +22,7 @@ export default function LoginPage({ onAuthenticated }) {
           ? { email, password }
           : { name, email, password, role };
 
-      const res = await fetch(endpoint, {
+      const res = await fetch(apiUrl(endpoint), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),

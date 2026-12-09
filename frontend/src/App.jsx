@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { LogOut, Sprout } from "lucide-react";
+import { apiUrl } from "./config";
 import { useDashboardWS } from "./hooks/useDashboardWS";
 import LiveCallFeed from "./components/LiveCallFeed";
 import FarmerProfileCard from "./components/FarmerProfileCard";
@@ -74,7 +75,7 @@ export default function App() {
       setChecking(false);
       return;
     }
-    fetch("/api/auth/me", {
+    fetch(apiUrl("/api/auth/me"), {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((r) => (r.ok ? r.json() : null))

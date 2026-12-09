@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { apiUrl, wsUrl } from "../config";
 
 export function useDashboardWS() {
   const [connected, setConnected] = useState(false);
@@ -10,14 +11,12 @@ export function useDashboardWS() {
   const wsRef = useRef(null);
 
   useEffect(() => {
-    fetch("/api/calls")
+    fetch(apiUrl("/api/calls"))
       .then((r) => r.json())
       .then((data) => Array.isArray(data) && setRecentCalls(data))
       .catch(() => {});
 
-    const proto = window.location.protocol === "https:" ? "wss:" : "ws:";
-    const wsUrl = `${proto}//${window.location.host}/ws/dashboard`;
-    const ws = new WebSocket(wsUrl);
+    const ws = new WebSocket(wsUrl("/ws/dashboard"));
     wsRef.current = ws;
 
     ws.onopen = () => setConnected(true);
@@ -49,7 +48,7 @@ export function useDashboardWS() {
         setActiveCall((prev) =>
           prev ? { ...prev, status: "ended", summary: msg.summary } : null
         );
-        fetch("/api/calls")
+        fetch(apiUrl("/api/calls"))
           .then((r) => r.json())
           .then((data) => Array.isArray(data) && setRecentCalls(data))
           .catch(() => {});

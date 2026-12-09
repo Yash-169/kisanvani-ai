@@ -1,5 +1,6 @@
 import React, { useRef, useState } from "react";
 import { Mic, MicOff, PhoneCall, PhoneOff, Send } from "lucide-react";
+import { wsUrl } from "../config";
 
 function float32ToInt16Base64(float32Array) {
   const int16 = new Int16Array(float32Array.length);
@@ -54,8 +55,7 @@ export default function PhoneSimulator() {
     audioCtxRef.current = ctx;
     nextPlayTimeRef.current = ctx.currentTime;
 
-    const proto = window.location.protocol === "https:" ? "wss:" : "ws:";
-    const ws = new WebSocket(`${proto}//${window.location.host}/ws/simulator`);
+    const ws = new WebSocket(wsUrl("/ws/simulator"));
     wsRef.current = ws;
 
     ws.onopen = async () => {
