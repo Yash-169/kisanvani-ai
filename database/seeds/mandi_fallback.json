@@ -1,0 +1,62 @@
+[
+  {
+    "crop": "onion",
+    "market": "Lasalgaon (Nashik)",
+    "state": "Maharashtra",
+    "min_price": 1800,
+    "max_price": 2650,
+    "modal_price": 2250,
+    "unit": "INR per Quintal",
+    "source": "Fallback Reference Data"
+  },
+  {
+    "crop": "cotton",
+    "market": "Akola",
+    "state": "Maharashtra",
+    "min_price": 6800,
+    "max_price": 7450,
+    "modal_price": 7150,
+    "unit": "INR per Quintal",
+    "source": "Fallback Reference Data"
+  },
+  {
+    "crop": "soybean",
+    "market": "Latur",
+    "state": "Maharashtra",
+    "min_price": 4350,
+    "max_price": 4780,
+    "modal_price": 4560,
+    "unit": "INR per Quintal",
+    "source": "Fallback Reference Data"
+  },
+  {
+    "crop": "tomato",
+    "market": "Pune",
+    "state": "Maharashtra",
+    "min_price": 1200,
+    "max_price": 2100,
+    "modal_price": 1650,
+    "unit": "INR per Quintal",
+    "source": "Fallback Reference Data"
+  },
+  {
+    "crop": "wheat",
+    "market": "Indore",
+    "state": "Madhya Pradesh",
+    "min_price": 2450,
+    "max_price": 2890,
+    "modal_price": 2680,
+    "unit": "INR per Quintal",
+    "source": "Fallback Reference Data"
+  },
+  {
+    "crop": "rice",
+    "market": "Nagpur",
+    "state": "Maharashtra",
+    "min_price": 2900,
+    "max_price": 3600,
+    "modal_price": 3250,
+    "unit": "INR per Quintal",
+    "source": "Fallback Reference Data"
+  }
+]

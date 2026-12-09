@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cotton_yellow_leaves",
+    "crop": "cotton",
+    "topic": "leaf yellowing and wilting",
+    "region": "Maharashtra",
+    "advice": "Yellowing and wilting of cotton leaves is commonly caused by sucking pests (jassids/whiteflies), nitrogen or magnesium deficiency, or root rot from waterlogging. Check the underside of leaves for tiny green hoppers or whiteflies. Drain excess standing water immediately. For sucking pests, spray Neem oil (Azadirachtin 1500 ppm at 3 to 5 ml per liter of water) as a first organic step, or consult the local Krishi Kendra before using Imidacloprid. If soil is dry and leaves are pale yellow from the bottom up, apply a light top dressing of urea or foliar 19:19:19."
+  },
+  {
+    "id": "cotton_bollworm",
+    "crop": "cotton",
+    "topic": "pink bollworm and boll damage",
+    "region": "Maharashtra",
+    "advice": "Pink bollworm larvae bore into cotton bolls and cause rosette flowers and damaged lint. Install 4 to 5 pheromone traps per acre to monitor moth activity. Collect and destroy fallen rosette flowers and infested bolls. Spray Neem Seed Kernel Extract (NSKE 5%) at early flowering. If infestation crosses threshold, consult your local Krishi Kendra for recommended Emamectin Benzoate dosage."
+  },
+  {
+    "id": "onion_purple_blotch",
+    "crop": "onion",
+    "topic": "purple blotch and leaf blight",
+    "region": "Nashik, Maharashtra",
+    "advice": "Purple blotch in onion appears as small sunken purple-brown spots on leaves, especially during humid or rainy weather. Avoid overhead irrigation and ensure good field drainage. Remove severely infected outer leaves. Spray Mancozeb (2.5 grams per liter of water) or consult a local Krishi Kendra for Azoxystrobin-based fungicide if humidity stays high."
+  },
+  {
+    "id": "onion_thrips",
+    "crop": "onion",
+    "topic": "thrips curling leaves",
+    "region": "Maharashtra",
+    "advice": "Onion thrips cause silvery streaks and upward curling of young leaves. Irrigate at regular intervals to avoid water stress, which worsens thrips. Install blue sticky traps at 10 to 12 per acre. Spray Neem oil (3 ml per liter) early in the morning or evening; for severe attacks, verify Fipronil dosage with your local Krishi Kendra."
+  },
+  {
+    "id": "soybean_yellow_mosaic",
+    "crop": "soybean",
+    "topic": "yellow mosaic virus and whitefly",
+    "region": "Vidarbha and Marathwada",
+    "advice": "Soybean Yellow Mosaic Virus causes bright yellow-green mottling on leaves and stunted pods, spread by whiteflies. Immediately uproot and bury infected plants away from the field so the virus does not spread. Install yellow sticky traps (8 to 10 per acre) to control whiteflies, and spray Neem oil or consult your Krishi Kendra for Thiamethoxam."
+  },
+  {
+    "id": "wheat_aphids_rust",
+    "crop": "wheat",
+    "topic": "aphids and yellow rust",
+    "region": "North and Central India",
+    "advice": "For aphids clustering on wheat earheads, avoid excessive nitrogen fertilizer and spray Neem oil if mild. For yellow rust (yellow powdery stripes on leaves), act quickly: avoid heavy irrigation during cool cloudy weather and consult your local Krishi Kendra immediately for Propiconazole spray."
+  },
+  {
+    "id": "rice_stem_borer",
+    "crop": "rice",
+    "topic": "dead heart and white ear stem borer",
+    "region": "Konkan and India",
+    "advice": "Dead hearts in young rice plants or white empty panicles at flowering indicate yellow stem borer. Drain standing water for 2 to 3 days if possible, use pheromone traps (4 per acre), and encourage natural spiders/wasps by avoiding early broad-spectrum sprays. For severe infestation, verify Cartap Hydrochloride granules with your Krishi Kendra."
+  },
+  {
+    "id": "tomato_early_blight",
+    "crop": "tomato",
+    "topic": "dark concentric rings early blight",
+    "region": "Maharashtra and India",
+    "advice": "Early blight in tomato causes dark brown spots with concentric rings on lower leaves. Stake plants to keep foliage off wet soil, prune lower infected leaves, and water at the root zone instead of wetting leaves. Spray Copper Oxychloride (2.5 grams per liter) or Mancozeb after consulting your local Krishi Kendra."
+  },
+  {
+    "id": "general_soil_moisture_rain",
+    "crop": "general",
+    "topic": "heavy rain and waterlogging management",
+    "region": "India",
+    "advice": "Before heavy rain, clear field bunds and drainage channels so water does not stagnate near roots for more than 24 hours. Postpone fertilizer application and pesticide spraying if rain is forecast within 6 hours, as runoff wastes inputs."
+  }
+]
